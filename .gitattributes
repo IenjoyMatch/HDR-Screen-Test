@@ -1,0 +1,2 @@
+# Exclude the bundled third-party library from GitHub language statistics.
+packages/flutter_miuix/** linguist-vendored
